@@ -1,5 +1,8 @@
 # CodexProbe
 
+This project implements [Task 07: Codex LLM Call Recorder](https://github.com/STAR-Computing/ProgrammingTask/blob/master/07_codex_llm_call_recorder.md)
+from the [STAR-Computing ProgrammingTask repository](https://github.com/STAR-Computing/ProgrammingTask).
+
 A local reverse proxy that records Codex LLM request and response bodies while
 forwarding them to a configurable backend. The recorder does not execute tools;
 Codex does. It does not convert Responses to Chat Completions or repair outputs.
