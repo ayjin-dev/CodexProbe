@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.egg-info/
+logs/*
+!logs/local_manual_add.jsonl
+!logs/openai_manual_add.jsonl
+locallogs/
+# Automatic trial runs stay local; the two selected manual logs above are public.
+/examples/recorded_cases/*/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.pytest_cache/
+build/
+dist/
+local-codex-home/
+examples/runs/
+.DS_Store
+Thumbs.db
+# Local Ollama/runtime artifacts, never model weights or login state.
+/ollama
+/.ollama/
+/.codex/
+*.gguf
+*.safetensors
+
+# Private project notes and submission/audit material.
+/local-notes/

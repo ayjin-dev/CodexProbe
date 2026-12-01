@@ -1,0 +1,10 @@
+{
+  "backend_url": "http://127.0.0.1:11434/v1",
+  "backend_name": "local-ollama-qwen",
+  "wire_api": "responses",
+  "seed": null,
+  "listen_port": 8135,
+  "read_timeout_s": 600,
+  "trust_env": false,
+  "log_dir": "locallogs"
+}
